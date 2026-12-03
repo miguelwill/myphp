@@ -38,6 +38,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     msmtp \
     msmtp-mta \
     bsd-mailx \
+    p7zip \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 
